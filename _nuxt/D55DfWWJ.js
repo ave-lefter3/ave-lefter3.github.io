@@ -1,0 +1,1 @@
+import{_c as o,vc as r}from"./DzgfFCdu.js";import{t as n}from"./dapq-uZ12.js";var t=null;function c(){return t??=function(){const{token_logo_url:t}=r(),c=o=>`${t}chain/${o}.png`;return{logoUrl:c,colorOf:r=>o(r)||n(c(r))}}(),t}export{c as t};

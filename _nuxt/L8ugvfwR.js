@@ -1,0 +1,1 @@
+import{p as t}from"./DDzvYQn7.js";import{B as e,w as o}from"./ci5gUNoE.js";import{t as r}from"./cwfHa-ih.js";e();function i(){const e=r(),i=t(),a=o(()=>e.topbarVisible&&"perp-id"!==i.name),s=o(()=>a.value?32:0),p=o(()=>96+s.value);return{headerHeight:60,footerHeight:36,topbarVisible:a,topbarHeight:s,chromeHeight:p}}export{i as t};
