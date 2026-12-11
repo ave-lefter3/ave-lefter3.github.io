@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as l,M as e,O as o,P as r,tt as a}from"./C8gzw2uc.js";import{t as s}from"./B7-AdxM2.js";l();var t={class:"float-panel bg-[--float-panel-bg] w-100% h-100% relative overflow-hidden border-1px border-solid border-[--float-panel-border] rounded-8px flex flex-col"},p=r({__name:"pumpContent",props:{scrollHeight:{}},setup:l=>(r,p)=>(a(),o("div",t,[e(s,{variant:"float","scroll-height":l.scrollHeight,class:"flex-1 min-h-0"},null,8,["scroll-height"])]))});export{p as default};

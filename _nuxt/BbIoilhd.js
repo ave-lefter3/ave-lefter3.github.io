@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{s as e}from"./B2xfSxKg.js";import{t}from"./Coi4caID.js";async function o(e,o){const n=function(e){return e?[e.symbol,e.name].filter((e,t,o)=>e&&o.indexOf(e)===t).join(" | "):""}(e);if(!n)return;let a=!1;try{await navigator.clipboard.writeText(n),a=!0}catch{const e=document.createElement("textarea");e.readOnly=!0,e.style.position="absolute",e.style.left="-9999px",e.value=n,document.body.appendChild(e),e.select(),a=document.execCommand("copy"),document.body.removeChild(e)}a&&t({type:"success",message:o,plain:!0})}export{o as t};

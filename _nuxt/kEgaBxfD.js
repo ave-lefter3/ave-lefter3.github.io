@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import"./4-4DzUge.js";import"./BRGiryi2.js";import"./D9Btp5cu.js";import{B as s,P as t}from"./C8gzw2uc.js";s();var a=t({__name:"[...all]",setup:s=>()=>{}});export{a as default};
