@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{vn as e,xn as t}from"./BE8L_o33.js";var n=200,r=150,i=t(null),a=e(!1),o=t(null),s;function c(e,t){clearTimeout(s),s=setTimeout(e,t)}function l(e,t=!1){c(()=>{i.value=e},t?0:n)}function u(){a.value=!1,c(()=>{i.value=null},r)}function d(){clearTimeout(s),a.value=!0}function f(e){i.value?.el===e&&(clearTimeout(s),a.value=!1,i.value=null)}function p(e){o.value=e}export{d as a,l as c,f as i,i as n,u as o,a as r,p as s,o as t};

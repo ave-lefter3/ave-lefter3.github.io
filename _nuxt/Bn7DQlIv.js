@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$ as e}from"./-4tQ8TiB.js";function t(t){return t===`solana`||t===`tron`||t===`ton`||t===`sui`?t:t===`hyperliquid`||e(t)?`eth`:null}function n(e,n){if(!n||!e?.chainFamilies)return!0;let r=t(n);return r?e.chainFamilies.includes(r):!!e.addresses?.some(e=>e?.chain===n&&e.address)}function r(e,t,r){return!!e&&!n(e,t)&&r===0}export{r as n,n as r,t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{en as e,oc as t}from"./-4tQ8TiB.js";import{t as n}from"./CBKRFIOb.js";function r(){let{token_logo_url:r}=t(),i=e=>`${r}chain/${e}.png`;return{logoUrl:i,colorOf:t=>e(t)||n(i(t))}}var i=null;function a(){return i??=r(),i}export{a as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{rs as e}from"./-4tQ8TiB.js";import{g as t}from"./BE8L_o33.js";function n(e){let t=Number(e);return t>0?Math.min(t,100)/100:0}function r(){let r=e();return t(()=>n(r.audioSettings.audio.volume))}export{r as n,n as t};

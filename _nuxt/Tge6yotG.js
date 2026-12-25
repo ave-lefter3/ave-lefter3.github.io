@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{l as e}from"./DGQt_rbI.js";import{t}from"./CruEc0vT.js";function n(){let n=e(),{connectAndLogin:r}=t();function i(){return n.isConnectLogin?!0:(r(),!1)}return{requireHlLogin:i}}export{n as t};
