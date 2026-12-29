@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{f as e}from"./D6jz4boJ.js";import{On as t,g as n,k as r,mt as i,v as a}from"./BE8L_o33.js";import{t as o}from"./CWDA9I66.js";var s=r({__name:`@[x]`,setup(r){let s=e(),c=n(()=>String(s.params.x||``));return(e,n)=>(i(),a(o,{x:t(c)},null,8,[`x`]))}});export{s as default};

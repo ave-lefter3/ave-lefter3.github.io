@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+function e(e){let t=()=>{};if(typeof window>`u`)return t;if(performance.getEntriesByName(`first-contentful-paint`).length)return e(),t;let n=!1,r=null,i=null,a=()=>{n||(n=!0,r?.disconnect(),r=null,i&&clearTimeout(i),i=null,e())};i=setTimeout(a,5e3);try{r=new PerformanceObserver(e=>{e.getEntries().some(e=>e.name===`first-contentful-paint`)&&a()}),r.observe({type:`paint`,buffered:!0})}catch{r=null}return()=>{n||(n=!0,r?.disconnect(),r=null,i&&clearTimeout(i),i=null)}}export{e as t};

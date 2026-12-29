@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./CYzod0MK.js";function t(t){if(!t)return null;let n=new e(t.current_price_usd??NaN),r=new e(t.total??NaN).minus(t.lock_amount||0).minus(t.burn_amount||0).minus(t.other_amount||0),i=n.times(r);return n.gt(0)&&r.gt(0)&&i.isFinite()?i:null}export{t};

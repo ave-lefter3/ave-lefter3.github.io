@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./CYzod0MK.js";import{a as t}from"./DsUYkG0X.js";function n(n){if(n==null||n===``)return``;let r=e(n);return r.isFinite()?`${t(r.times(100))}%`:``}export{n as t};

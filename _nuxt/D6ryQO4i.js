@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{f as e}from"./D6jz4boJ.js";import{Ht as t,vn as n,xn as r}from"./BE8L_o33.js";import{Pr as i}from"./grs9sg__.js";var a=r(null),o=r(``),s=r(``);function c(){let r=e(),a=n(!1);return t([()=>r.name,o],([e,t])=>{(e===`hyperliquid-id`||t)&&(a.value=!0,i())},{immediate:!0}),{mounted:a}}export{c as i,o as n,a as r,s as t};

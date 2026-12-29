@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{ft as e}from"./BE8L_o33.js";var t=2e3,n=()=>typeof window<`u`&&typeof window.requestIdleCallback==`function`;function r(e,r=t){if(typeof window>`u`)return()=>{};if(n()){let t=window.requestIdleCallback(()=>e(),{timeout:r});return()=>window.cancelIdleCallback?.(t)}let i=setTimeout(e,1);return()=>clearTimeout(i)}function i(){let t=new Set;return e(()=>{t.forEach(e=>e()),t.clear()}),{run:(e,n)=>{let i=()=>{};return i=r(()=>{t.delete(i),e()},n),t.add(i),i}}}export{i as n,r as t};

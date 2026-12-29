@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$ as e,Yi as t,ea as n,kr as r,tn as i}from"./grs9sg__.js";function a(e){let t=i(),n=r().walletsForChain(e);return t.evmAddress&&(!n.length||n.includes(t.evmAddress))?t.evmAddress:n[0]||t.evmAddress||``}function o(e){let t=i(),n=a(e);return(t.walletList?.find?.(e=>e.evmAddress===n))?.addresses?.find?.(t=>t?.chain===e)?.address||t.userInfo?.addresses?.find?.(t=>t?.chain===e)?.address||``}function s(r,a){return a&&i().walletList?.find?.(i=>n(t(r,i?.addresses)?.address,a,r)||e(r)&&n(i?.evmAddress,a,r))?.name||``}export{o as n,a as r,s as t};

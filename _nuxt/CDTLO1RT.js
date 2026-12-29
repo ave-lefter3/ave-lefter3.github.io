@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{c as e,h as t,u as n}from"./BnPB28hM.js";import{g as r}from"./Y9Ok36nC.js";function i(i,a,o){if(!t(o))return!1;var s=typeof a;return(s==`number`?r(o)&&n(a,o.length):s==`string`&&a in o)?e(o[a],i):!1}export{i as t};
